@@ -1,0 +1,533 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<UndoHistory>
+  <UndoTransaction timestamp="2026-12-12T18:20:29.472257+02" name="automation event move">
+    <MementoUndoCommand obj-id="1454" type-name="ARDOUR::AutomationList">
+      <AutomationList automation-id="gain" id="1454" interpolation-style="Exponential" time-domain="AudioTime" state="Play">
+        <events>a376320 0
+a4233600000 0.70794570446014404
+a42336000000 0.95972496271133423
+</events>
+      </AutomationList>
+    </MementoUndoCommand>
+    <MementoRedoCommand obj-id="1454" type-name="ARDOUR::AutomationList">
+      <AutomationList automation-id="gain" id="1454" interpolation-style="Exponential" time-domain="AudioTime" state="Play">
+        <events>a376320 0
+a4233600000 0.70794570446014404
+a42336000000 0.99999994039535522
+</events>
+      </AutomationList>
+    </MementoRedoCommand>
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseDraw" zoom="5504" left-frame="1731833" y-origin="0">
+        <Selection>
+          <ControlPoint type="track" route-id="1416" automation-list-id="1454" parameter="gain" view-index="2"/>
+          <Marker id="20659" start="1"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseDraw" zoom="5504" left-frame="1731833" y-origin="0">
+        <Selection>
+          <ControlPoint type="track" route-id="1416" automation-list-id="1454" parameter="gain" view-index="2"/>
+          <Marker id="20659" start="1"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction timestamp="2026-12-12T18:20:33.876448+02" name="add automation event">
+    <MementoCommand obj-id="1454" type-name="ARDOUR::AutomationList">
+      <AutomationList automation-id="gain" id="1454" interpolation-style="Exponential" time-domain="AudioTime" state="Play">
+        <events>a376320 0
+a4233600000 0.70794570446014404
+a42336000000 0.99999994039535522
+</events>
+      </AutomationList>
+      <AutomationList automation-id="gain" id="1454" interpolation-style="Exponential" time-domain="AudioTime" state="Play">
+        <events>a376320 0
+a4233600000 0.70794570446014404
+a42336000000 0.99999994039535522
+a50803200000 0.04292084276676178
+</events>
+      </AutomationList>
+    </MementoCommand>
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseDraw" zoom="5504" left-frame="1936136" y-origin="0">
+        <Selection>
+          <ControlPoint type="track" route-id="1416" automation-list-id="1454" parameter="gain" view-index="2"/>
+          <Marker id="20659" start="1"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseDraw" zoom="5504" left-frame="1936136" y-origin="0">
+        <Selection>
+          <ControlPoint type="track" route-id="1416" automation-list-id="1454" parameter="gain" view-index="3"/>
+          <Marker id="20659" start="1"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction timestamp="2026-12-12T18:20:36.656064+02" name="automation event move">
+    <MementoUndoCommand obj-id="1454" type-name="ARDOUR::AutomationList">
+      <AutomationList automation-id="gain" id="1454" interpolation-style="Exponential" time-domain="AudioTime" state="Play">
+        <events>a376320 0
+a4233600000 0.70794570446014404
+a42336000000 0.99999994039535522
+a50803200000 0.04292084276676178
+</events>
+      </AutomationList>
+    </MementoUndoCommand>
+    <MementoRedoCommand obj-id="1454" type-name="ARDOUR::AutomationList">
+      <AutomationList automation-id="gain" id="1454" interpolation-style="Exponential" time-domain="AudioTime" state="Play">
+        <events>a376320 0
+a4233600000 0.70794570446014404
+a42336000000 0.99999994039535522
+a50803200000 0.0010506436228752136
+</events>
+      </AutomationList>
+    </MementoRedoCommand>
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseDraw" zoom="5504" left-frame="2018779" y-origin="0">
+        <Selection>
+          <ControlPoint type="track" route-id="1416" automation-list-id="1454" parameter="gain" view-index="3"/>
+          <Marker id="20659" start="1"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseDraw" zoom="5504" left-frame="2018779" y-origin="0">
+        <Selection>
+          <ControlPoint type="track" route-id="1416" automation-list-id="1454" parameter="gain" view-index="3"/>
+          <Marker id="20659" start="1"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction timestamp="2026-12-12T18:20:41.743681+02" name="automation event move">
+    <MementoUndoCommand obj-id="1454" type-name="ARDOUR::AutomationList">
+      <AutomationList automation-id="gain" id="1454" interpolation-style="Exponential" time-domain="AudioTime" state="Play">
+        <events>a376320 0
+a4233600000 0.70794570446014404
+a42336000000 0.99999994039535522
+a50803200000 0.0010506436228752136
+</events>
+      </AutomationList>
+    </MementoUndoCommand>
+    <MementoRedoCommand obj-id="1454" type-name="ARDOUR::AutomationList">
+      <AutomationList automation-id="gain" id="1454" interpolation-style="Exponential" time-domain="AudioTime" state="Play">
+        <events>a376320 0
+a4233600000 0.70794570446014404
+a42336000000 0.99999994039535522
+a50803200000 0
+</events>
+      </AutomationList>
+    </MementoRedoCommand>
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseDraw" zoom="5504" left-frame="2266247" y-origin="0">
+        <Selection>
+          <ControlPoint type="track" route-id="1416" automation-list-id="1454" parameter="gain" view-index="3"/>
+          <Marker id="20659" start="1"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseDraw" zoom="5504" left-frame="2266247" y-origin="0">
+        <Selection>
+          <ControlPoint type="track" route-id="1416" automation-list-id="1454" parameter="gain" view-index="3"/>
+          <Marker id="20659" start="1"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction timestamp="2026-12-12T18:21:29.390611+02" name="automation event move">
+    <MementoUndoCommand obj-id="1454" type-name="ARDOUR::AutomationList">
+      <AutomationList automation-id="gain" id="1454" interpolation-style="Exponential" time-domain="AudioTime" state="Play">
+        <events>a376320 0
+a4233600000 0.70794570446014404
+a42336000000 0.99999994039535522
+a50803200000 0
+</events>
+      </AutomationList>
+    </MementoUndoCommand>
+    <MementoRedoCommand obj-id="1454" type-name="ARDOUR::AutomationList">
+      <AutomationList automation-id="gain" id="1454" interpolation-style="Exponential" time-domain="AudioTime" state="Play">
+        <events>a376320 0
+a4233600000 0.70794570446014404
+a42336000000 0.70794570446014404
+a50803200000 0
+</events>
+      </AutomationList>
+    </MementoRedoCommand>
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="8016" left-frame="0" y-origin="0">
+        <Selection>
+          <ControlPoint type="track" route-id="1416" automation-list-id="1454" parameter="gain" view-index="2"/>
+          <Marker id="20659" start="1"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="8016" left-frame="0" y-origin="0">
+        <Selection>
+          <ControlPoint type="track" route-id="1416" automation-list-id="1454" parameter="gain" view-index="2"/>
+          <Marker id="20659" start="1"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction timestamp="2026-12-12T18:25:27.164162+02" name="duplicate region">
+    <StatefulDiffCommand obj-id="4113" type-name="ARDOUR::MidiPlaylist">
+      <Changes>
+        <Regions>
+          <Add id="20857"/>
+        </Regions>
+      </Changes>
+    </StatefulDiffCommand>
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="8016" left-frame="0" y-origin="280">
+        <Selection>
+          <Regions>
+            <Region id="20495"/>
+          </Regions>
+          <Marker id="20659" start="1"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="8016" left-frame="0" y-origin="280">
+        <Selection>
+          <Regions>
+            <Region id="20857"/>
+          </Regions>
+          <Marker id="20659" start="1"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction timestamp="2026-12-12T18:25:38.587286+02" name="duplicate region">
+    <StatefulDiffCommand obj-id="7558" type-name="ARDOUR::MidiPlaylist">
+      <Changes>
+        <Regions>
+          <Add id="20878"/>
+        </Regions>
+      </Changes>
+    </StatefulDiffCommand>
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="8016" left-frame="0" y-origin="280">
+        <Selection>
+          <Regions>
+            <Region id="20367"/>
+          </Regions>
+          <Marker id="20659" start="1"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="8016" left-frame="0" y-origin="280">
+        <Selection>
+          <Regions>
+            <Region id="20878"/>
+          </Regions>
+          <Marker id="20659" start="1"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction timestamp="2026-12-12T18:25:41.725760+02" name="Region end trim">
+    <StatefulDiffCommand obj-id="20878" type-name="ARDOUR::MidiRegion">
+      <Changes>
+        <whole-file from="1" to="0"/>
+        <length from="b30720@b614400" to="b15360@b614400"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="8016" left-frame="0" y-origin="280">
+        <Selection>
+          <Regions>
+            <Region id="20878"/>
+          </Regions>
+          <Marker id="20659" start="1"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="8016" left-frame="0" y-origin="280">
+        <Selection>
+          <Regions>
+            <Region id="20878"/>
+          </Regions>
+          <Marker id="20659" start="1"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction timestamp="2026-12-12T18:25:51.029975+02" name="Region end trim">
+    <StatefulDiffCommand obj-id="20878" type-name="ARDOUR::MidiRegion">
+      <Changes>
+        <length from="b15360@b614400" to="b7680@b614400"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="2004" left-frame="5400126" y-origin="280">
+        <Selection>
+          <Regions>
+            <Region id="20878"/>
+          </Regions>
+          <Marker id="20659" start="1"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="2004" left-frame="5400126" y-origin="280">
+        <Selection>
+          <Regions>
+            <Region id="20878"/>
+          </Regions>
+          <Marker id="20659" start="1"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction timestamp="2026-12-12T18:25:54.093180+02" name="Region end trim">
+    <StatefulDiffCommand obj-id="20857" type-name="ARDOUR::MidiRegion">
+      <Changes>
+        <whole-file from="1" to="0"/>
+        <length from="b30720@b614400" to="b7680@b614400"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="2004" left-frame="5400126" y-origin="280">
+        <Selection>
+          <Regions>
+            <Region id="20857"/>
+          </Regions>
+          <Marker id="20659" start="1"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="2004" left-frame="5400126" y-origin="280">
+        <Selection>
+          <Regions>
+            <Region id="20857"/>
+          </Regions>
+          <Marker id="20659" start="1"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction timestamp="2026-12-12T18:26:08.725192+02" name="duplicate region">
+    <StatefulDiffCommand obj-id="8808" type-name="ARDOUR::MidiPlaylist">
+      <Changes>
+        <Regions>
+          <Add id="20913"/>
+        </Regions>
+      </Changes>
+    </StatefulDiffCommand>
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="2004" left-frame="5400126" y-origin="307">
+        <Selection>
+          <Regions>
+            <Region id="20311"/>
+          </Regions>
+          <Marker id="20659" start="1"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="2004" left-frame="5400126" y-origin="307">
+        <Selection>
+          <Regions>
+            <Region id="20913"/>
+          </Regions>
+          <Marker id="20659" start="1"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction timestamp="2026-12-12T18:26:14.221776+02" name="Region end trim">
+    <StatefulDiffCommand obj-id="20913" type-name="ARDOUR::MidiRegion">
+      <Changes>
+        <whole-file from="1" to="0"/>
+        <length from="b30720@b614400" to="b7680@b614400"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="2004" left-frame="5400126" y-origin="307">
+        <Selection>
+          <Regions>
+            <Region id="20913"/>
+          </Regions>
+          <Marker id="20659" start="1"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="2004" left-frame="5400126" y-origin="307">
+        <Selection>
+          <Regions>
+            <Region id="20913"/>
+          </Regions>
+          <Marker id="20659" start="1"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction timestamp="2026-12-12T18:30:03.227810+02" name="duplicate region">
+    <StatefulDiffCommand obj-id="11932" type-name="ARDOUR::MidiPlaylist">
+      <Changes>
+        <Regions>
+          <Add id="20937"/>
+        </Regions>
+      </Changes>
+    </StatefulDiffCommand>
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="2004" left-frame="5960927" y-origin="400">
+        <Selection>
+          <Regions>
+            <Region id="20399"/>
+          </Regions>
+          <Marker id="20659" start="1"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="2004" left-frame="5960927" y-origin="400">
+        <Selection>
+          <Regions>
+            <Region id="20937"/>
+          </Regions>
+          <Marker id="20659" start="1"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction timestamp="2026-12-12T18:30:07.163018+02" name="Region end trim">
+    <StatefulDiffCommand obj-id="20937" type-name="ARDOUR::MidiRegion">
+      <Changes>
+        <whole-file from="1" to="0"/>
+        <length from="b30720@b614400" to="b7680@b614400"/>
+      </Changes>
+    </StatefulDiffCommand>
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="2004" left-frame="5960927" y-origin="400">
+        <Selection>
+          <Regions>
+            <Region id="20937"/>
+          </Regions>
+          <Marker id="20659" start="1"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="2004" left-frame="5960927" y-origin="400">
+        <Selection>
+          <Regions>
+            <Region id="20937"/>
+          </Regions>
+          <Marker id="20659" start="1"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction timestamp="2026-12-12T18:30:20.222118+02" name="delete note">
+    <NoteDiffCommand midi-source="20934">
+      <ChangedNotes>
+        <Change property="Length" old="1:1280" new="2:1280" id="611055"/>
+      </ChangedNotes>
+      <AddedNotes/>
+      <RemovedNotes>
+        <note id="629619" note="79" channel="0" time="1:1280" length="1:0" velocity="91"/>
+      </RemovedNotes>
+    </NoteDiffCommand>
+  </UndoTransaction>
+  <UndoTransaction timestamp="2026-12-12T18:30:21.173930+02" name="delete note">
+    <NoteDiffCommand midi-source="20934">
+      <ChangedNotes>
+        <Change property="Length" old="2:1280" new="4:0" id="611055"/>
+      </ChangedNotes>
+      <AddedNotes/>
+      <RemovedNotes>
+        <note id="611103" note="79" channel="0" time="2:1280" length="1:640" velocity="87"/>
+      </RemovedNotes>
+    </NoteDiffCommand>
+  </UndoTransaction>
+  <UndoTransaction timestamp="2026-12-12T18:31:04.466589+02" name="move marker">
+    <MementoCommand obj-id="68" type-name="ARDOUR::Locations">
+      <Locations>
+        <Location id="2092" name="session" start="b0" end="b737280" flags="IsSessionRange" locked="0" timestamp="1797078225" cue="0"/>
+        <Location id="2373" name="Loop" start="b0" end="b737280" flags="IsAutoLoop" locked="0" timestamp="1797078580" cue="0"/>
+        <Location id="15853" name="Introduction" start="b0" end="b122880" flags="IsMark,IsSection" locked="0" timestamp="1797086417" cue="0"/>
+        <Location id="15867" name="Couplet" start="b122880" end="b245760" flags="IsMark,IsSection" locked="0" timestamp="1797086434" cue="0"/>
+        <Location id="15876" name="Refrain" start="b245760" end="b307200" flags="IsMark,IsSection" locked="0" timestamp="1797086448" cue="0"/>
+        <Location id="17461" name="Couplet" start="b307200" end="b430080" flags="IsMark,IsSection" locked="0" timestamp="1797088417" cue="0"/>
+        <Location id="19431" name="Interlude" start="b430080" end="b491520" flags="IsMark,IsSection" locked="0" timestamp="1797091442" cue="0"/>
+        <Location id="20007" name="Couplet" start="b491520" end="b614400" flags="IsMark,IsSection" locked="0" timestamp="1797091515" cue="0"/>
+        <Location id="20659" name="Outroduction" start="b614400" end="b614400" flags="IsMark,IsSection" locked="0" timestamp="1797092373" cue="0"/>
+      </Locations>
+      <Locations>
+        <Location id="2092" name="session" start="b0" end="b737280" flags="IsSessionRange" locked="0" timestamp="1797078225" cue="0"/>
+        <Location id="2373" name="Loop" start="b92160" end="b737280" flags="IsAutoLoop" locked="0" timestamp="1797078580" cue="0"/>
+        <Location id="15853" name="Introduction" start="b0" end="b122880" flags="IsMark,IsSection" locked="0" timestamp="1797086417" cue="0"/>
+        <Location id="15867" name="Couplet" start="b122880" end="b245760" flags="IsMark,IsSection" locked="0" timestamp="1797086434" cue="0"/>
+        <Location id="15876" name="Refrain" start="b245760" end="b307200" flags="IsMark,IsSection" locked="0" timestamp="1797086448" cue="0"/>
+        <Location id="17461" name="Couplet" start="b307200" end="b430080" flags="IsMark,IsSection" locked="0" timestamp="1797088417" cue="0"/>
+        <Location id="19431" name="Interlude" start="b430080" end="b491520" flags="IsMark,IsSection" locked="0" timestamp="1797091442" cue="0"/>
+        <Location id="20007" name="Couplet" start="b491520" end="b614400" flags="IsMark,IsSection" locked="0" timestamp="1797091515" cue="0"/>
+        <Location id="20659" name="Outroduction" start="b614400" end="b614400" flags="IsMark,IsSection" locked="0" timestamp="1797092373" cue="0"/>
+      </Locations>
+    </MementoCommand>
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="8016" left-frame="0" y-origin="0">
+        <Selection>
+          <Regions>
+            <Region id="20937"/>
+          </Regions>
+          <Marker id="2373" start="1"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="8016" left-frame="0" y-origin="0">
+        <Selection>
+          <Regions>
+            <Region id="20937"/>
+          </Regions>
+          <Marker id="2373" start="1"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction timestamp="2026-12-12T18:31:06.849863+02" name="move marker">
+    <MementoCommand obj-id="68" type-name="ARDOUR::Locations">
+      <Locations>
+        <Location id="2092" name="session" start="b0" end="b737280" flags="IsSessionRange" locked="0" timestamp="1797078225" cue="0"/>
+        <Location id="2373" name="Loop" start="b92160" end="b737280" flags="IsAutoLoop" locked="0" timestamp="1797078580" cue="0"/>
+        <Location id="15853" name="Introduction" start="b0" end="b122880" flags="IsMark,IsSection" locked="0" timestamp="1797086417" cue="0"/>
+        <Location id="15867" name="Couplet" start="b122880" end="b245760" flags="IsMark,IsSection" locked="0" timestamp="1797086434" cue="0"/>
+        <Location id="15876" name="Refrain" start="b245760" end="b307200" flags="IsMark,IsSection" locked="0" timestamp="1797086448" cue="0"/>
+        <Location id="17461" name="Couplet" start="b307200" end="b430080" flags="IsMark,IsSection" locked="0" timestamp="1797088417" cue="0"/>
+        <Location id="19431" name="Interlude" start="b430080" end="b491520" flags="IsMark,IsSection" locked="0" timestamp="1797091442" cue="0"/>
+        <Location id="20007" name="Couplet" start="b491520" end="b614400" flags="IsMark,IsSection" locked="0" timestamp="1797091515" cue="0"/>
+        <Location id="20659" name="Outroduction" start="b614400" end="b614400" flags="IsMark,IsSection" locked="0" timestamp="1797092373" cue="0"/>
+      </Locations>
+      <Locations>
+        <Location id="2092" name="session" start="b0" end="b737280" flags="IsSessionRange" locked="0" timestamp="1797078225" cue="0"/>
+        <Location id="2373" name="Loop" start="b92160" end="b606720" flags="IsAutoLoop" locked="0" timestamp="1797078580" cue="0"/>
+        <Location id="15853" name="Introduction" start="b0" end="b122880" flags="IsMark,IsSection" locked="0" timestamp="1797086417" cue="0"/>
+        <Location id="15867" name="Couplet" start="b122880" end="b245760" flags="IsMark,IsSection" locked="0" timestamp="1797086434" cue="0"/>
+        <Location id="15876" name="Refrain" start="b245760" end="b307200" flags="IsMark,IsSection" locked="0" timestamp="1797086448" cue="0"/>
+        <Location id="17461" name="Couplet" start="b307200" end="b430080" flags="IsMark,IsSection" locked="0" timestamp="1797088417" cue="0"/>
+        <Location id="19431" name="Interlude" start="b430080" end="b491520" flags="IsMark,IsSection" locked="0" timestamp="1797091442" cue="0"/>
+        <Location id="20007" name="Couplet" start="b491520" end="b614400" flags="IsMark,IsSection" locked="0" timestamp="1797091515" cue="0"/>
+        <Location id="20659" name="Outroduction" start="b614400" end="b614400" flags="IsMark,IsSection" locked="0" timestamp="1797092373" cue="0"/>
+      </Locations>
+    </MementoCommand>
+    <MementoCommand obj-id="50" type-name="SelectionMemento">
+      <SelectionMemento mouse-mode="MouseObject" zoom="8016" left-frame="0" y-origin="0">
+        <Selection>
+          <Regions>
+            <Region id="20937"/>
+          </Regions>
+          <Marker id="2373" start="0"/>
+        </Selection>
+      </SelectionMemento>
+      <SelectionMemento mouse-mode="MouseObject" zoom="8016" left-frame="0" y-origin="0">
+        <Selection>
+          <Regions>
+            <Region id="20937"/>
+          </Regions>
+          <Marker id="2373" start="0"/>
+        </Selection>
+      </SelectionMemento>
+    </MementoCommand>
+  </UndoTransaction>
+  <UndoTransaction timestamp="2026-12-12T18:34:55.416817+02" name="change note">
+    <NoteDiffCommand midi-source="15347">
+      <ChangedNotes>
+        <Change property="NoteNumber" old="69" new="70" id="39856"/>
+      </ChangedNotes>
+      <AddedNotes/>
+      <RemovedNotes/>
+    </NoteDiffCommand>
+  </UndoTransaction>
+  <UndoTransaction timestamp="2026-12-12T18:34:58.505462+02" name="change note">
+    <NoteDiffCommand midi-source="15347">
+      <ChangedNotes>
+        <Change property="NoteNumber" old="70" new="65" id="39856"/>
+      </ChangedNotes>
+      <AddedNotes/>
+      <RemovedNotes/>
+    </NoteDiffCommand>
+  </UndoTransaction>
+</UndoHistory>
